@@ -1,0 +1,56 @@
+
+{
+    "nav": {
+        "shop": "Shop",
+        "blog": "Blog",
+        "dashboard": "Dashboard"
+    },
+    "home": {
+        "hero": {
+            "title": "Elevate Your Digital Universe",
+            "subtitle": "Discover a curated collection of premium digital assets, from stunning templates to in-depth courses. Your next masterpiece starts here.",
+            "exploreButton": "Explore Products",
+            "visitBlogButton": "Visit the Blog"
+        },
+        "featured": {
+            "title": "Featured Products",
+            "subtitle": "Handpicked assets to kickstart your creativity.",
+            "viewAllButton": "View All Products"
+        },
+        "whyChoose": {
+            "title": "Why Choose Digital Space?",
+            "subtitle": "We provide high-quality, professionally designed digital goods to help you create better, faster.",
+            "item1": {
+                "title": "Expertly Crafted Templates",
+                "description": "Save time with ready-to-use templates for websites, apps, and more."
+            },
+            "item2": {
+                "title": "In-Depth Courses & Books",
+                "description": "Level up your skills with comprehensive educational content from industry experts."
+            }
+        },
+        "fromOurBlog": {
+            "title": "From Our Blog",
+            "subtitle": "Insights on design, development, and the future of digital creation.",
+            "postTitle": "The Rise of AI in Digital Design",
+            "postExcerpt": "Explore how artificial intelligence is transforming the design landscape, from automated layouts to generative art...",
+            "readMoreButton": "Read More"
+        }
+    },
+    "shop": {
+        "title": "Our Products",
+        "subtitle": "Browse our collection of digital goods designed to empower your creative process.",
+        "noProductsFound": {
+            "title": "No Products Found",
+            "subtitle": "Try adjusting your filters."
+        }
+    },
+    "filters": {
+        "title": "Filters",
+        "searchPlaceholder": "Search products...",
+        "categories": "Categories"
+    },
+    "product": {
+        "addToCart": "Add to Cart"
+    }
+}
